@@ -1,1 +1,49 @@
-
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Effect Business Knowledge Base",
+  "colors": {
+    "primary": "#0B6BB3",
+    "light": "#3B9CD9",
+    "dark": "#0B6BB3"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "about-effectbusiness-com"
+        ]
+      },
+      {
+        "group": "Editorial Standards",
+        "pages": [
+          "editorial-standards"
+        ]
+      },
+      {
+        "group": "Topics",
+        "pages": [
+          "topics/health-wellness"
+        ]
+      },
+      {
+        "group": "Areas",
+        "pages": [
+          "areas/clearwater",
+          "areas/omaha"
+        ]
+      },
+      {
+        "group": "Featured Businesses",
+        "pages": [
+          "clients/champion-plumbing"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}
