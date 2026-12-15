@@ -25,19 +25,25 @@
       {
         "group": "Topics",
         "pages": [
-          "topics/health-wellness"
+          "topics/automotive",
+          "topics/health-wellness",
+          "topics/pets",
+          "topics/retail",
+          "topics/professional-services"
         ]
       },
       {
         "group": "Areas",
         "pages": [
           "areas/clearwater",
+          "areas/lincoln",
           "areas/omaha"
         ]
       },
       {
         "group": "Featured Businesses",
         "pages": [
+          "clients/ac-plus-heating-air-wrightwood",
           "clients/champion-plumbing"
         ]
       }
