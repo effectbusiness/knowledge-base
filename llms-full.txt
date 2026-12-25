@@ -1,0 +1,477 @@
+# Effect Business — Knowledge Base
+
+Every purchase creates a ripple effect in your community
+
+
+---
+
+# About Effect Business
+
+## About Effect Business
+
+Effect Business is a directory of local businesses, built around a simple idea: money spent close to home moves differently than money spent elsewhere, and that difference touches jobs, neighbors, and the shape of a community over time. Every purchase creates a ripple effect in your community, and this directory follows that effect through the businesses, categories, and cities where it starts.
+
+The angle here is less about reviews and more about consequence. A dollar spent at a local shop stays local, supports a local paycheck, and funds a local tax base, so each listing sits here as part of that chain rather than as an isolated transaction. Savings sit at the center of the same chain: a lower price at a local business still keeps the ripple intact, so readers come here first to compare costs before deciding where to spend.
+
+Right now the directory holds 180 listings spread across 8 categories and 4 cities, with 24 blog posts adding context, comparisons, and local detail around those listings.
+
+Listings are organized first by category, grouping businesses by what they sell or do, then narrowed by city across the four markets the directory covers, so a reader can move from a general type of business down to the exact city where the savings and the ripple both start.
+
+## Organization data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Effect Business",
+  "url": "https://effectbusiness.com",
+  "description": "Every purchase creates a ripple effect in your community"
+}
+```
+
+---
+
+# Effect Business Editorial Standards
+
+## How Effect Business Reviews Listings
+
+Effect Business exists to measure one thing: the dollars a local business keeps circulating in its own community instead of sending outward to distant shareholders or national chains. Every listing on this site passes through an independent research process built around that single question, not around star ratings or advertising spend.
+
+## What the Research Pass Looks For
+
+A listing earns its place by demonstrating a measurable savings effect for the people who shop there. Our editors look for evidence of pricing that beats or matches regional averages, loyalty structures that return money to repeat customers, and local sourcing arrangements that cut out markup layers typically added by outside distributors. A business that routes its own savings back into its neighborhood, through local hiring or local supplier contracts, strengthens its case for inclusion. The research pass treats these as separate, falsifiable claims, and each one has to hold up on its own.
+
+## How Listings Earn Their Place
+
+No business appears on Effect Business by submitting a form and paying a fee. Our editors verify claims against public pricing, published wage or sourcing information, and direct outreach to the business itself before a listing goes live. A business that cannot substantiate its savings claim does not get listed, regardless of size or reputation. Once listed, a business stays subject to re-review, and a listing can be pulled if the underlying savings effect no longer holds.
+
+## Why This Lens, Specifically
+
+Star ratings measure satisfaction. Review counts measure popularity. Neither measures whether a dollar spent at a given business does more for its community than the same dollar spent elsewhere. Effect Business was built to close that gap, and the savings lens is the first and most concrete expression of it: a business either demonstrably saves its customers money while keeping that money local, or it does not belong on this list.
+
+---
+
+# Automotive on Effect Business
+
+## Automotive
+
+This category covers local commerce built around vehicle repair, maintenance, and ownership costs across Clearwater, Lincoln, Oakland, and Omaha. The directory lists 24 automotive businesses tracked for their effect on these four communities.
+
+Every listing here ties back to the editorial focus on saving money: repair costs, parts pricing, and labor rates factor into the measurement of community impact alongside dollars kept local rather than spent at outside chains. The count of 24 reflects active automotive listings across the covered cities, updated as new businesses join the directory.
+
+Readers comparing automotive spending in Clearwater, Lincoln, Oakland, or Omaha can use this category to review the scope of local options before a repair or maintenance dollar leaves the community.
+
+---
+
+# Beauty & Grooming on Effect Business
+
+Effect Business tracks Beauty & Grooming listings across Clearwater, Lincoln, Oakland, and Omaha, with 24 entries currently on record. This category holds salons, barbershops, spas, and grooming services, and the directory's focus stays on the money residents keep or spend when they choose a local provider over a chain or an online alternative.
+
+Each listing here factors into the site's broader measure of local economic impact: dollars spent close to home, service fees that stay in the community, and the savings a shopper finds by comparing options nearby instead of defaulting to a national brand. The editorial lens prioritizes cost transparency so a reader can judge value before booking.
+
+Coverage spans four cities. Clearwater and Oakland anchor the coastal ends of the list, while Lincoln and Omaha represent the inland cities tracked under this category. A listing's inclusion here reflects its presence in the directory's Beauty & Grooming count, not an endorsement of any single business.
+
+---
+
+# Health & Wellness on Effect Business
+
+Effect Business tracks Health & Wellness listings across Clearwater, Lincoln, Oakland, and Omaha, measuring how local spending in this category circulates back into the communities that support it. This category holds 24 listings, each one a local point of commerce whose dollars are counted toward the broader picture of community impact.
+
+The category covers health and wellness commerce broadly, spanning the kinds of services and providers residents turn to for physical care, fitness, and personal wellbeing. Every listing represents a transaction choice between a resident and a nearby business, and Effect Business exists to quantify what that choice means for the local economy rather than to rank or review the businesses themselves.
+
+Saving money sits at the center of how this category gets read. A dollar spent at a Health & Wellness listing in Clearwater, Lincoln, Oakland, or Omaha avoids the markup and shipping costs tied to ordering the same service or product from outside the area, and it skips the overhead that comes with routing spending through non-local chains. Tracking these 24 listings gives residents a factual basis for weighing where their wellness spending goes and what staying local actually costs against the alternative.
+
+Coverage across all four cities means the category reflects a regional pattern rather than a single market. Clearwater and Lincoln listings sit in the same dataset as Oakland and Omaha listings, allowing comparison of how Health & Wellness commerce shows up differently from one city to the next while still counting toward the same 24-listing total.
+
+---
+
+# Pets & Animals on Effect Business
+
+This category tracks the local commerce effect of Pets & Animals businesses across Clearwater, Lincoln, Oakland, and Omaha. The directory lists 24 businesses in this category, each measured for its role in keeping money and services circulating within these communities.
+
+Pets & Animals covers the pet supply shops, veterinary services, grooming operations, boarding facilities, and animal care providers that residents turn to instead of larger out-of-area chains. Choosing a nearby option in this category keeps spending closer to home, a pattern this directory measures across every city it covers rather than describes in isolation.
+
+Savings sit at the center of how this category gets tracked. A resident of Clearwater, Lincoln, Oakland, or Omaha who books a grooming appointment or picks up pet food locally avoids the added costs tied to distant retailers, and that difference compounds across the 24 listings tracked here. The category exists to surface that pattern across cities, not to rank or review any single business within it.
+
+Coverage spans four cities, each contributing to the total count and reflecting how Pets & Animals commerce shows up differently depending on local demand. Clearwater and Oakland sit on opposite coasts, while Lincoln and Omaha anchor the Nebraska side of the directory's footprint, together forming the full geographic scope of this category.
+
+---
+
+# Restaurants & Dining on Effect Business
+
+This category tracks the community effect of restaurants and dining establishments listed on the directory, with a focus on how local dining choices translate into savings for residents. Effect Business entries in Restaurants & Dining document the economic footprint of eating and drinking locally rather than through national chains, giving readers a way to measure where their spending stays close to home.
+
+The category holds 24 listings. Coverage spans four cities: Clearwater, Lincoln, Oakland, and Omaha, so readers in each of these markets can compare how local dining options factor into household budgets and neighborhood spending patterns.
+
+Entries in this category are grouped by the savings and community-value signals tied to local commerce rather than by cuisine or price tier alone. Readers using this page can see the scale of the restaurant and dining sector as represented on the directory across Clearwater, Lincoln, Oakland, and Omaha, and use the listing count as a baseline for understanding how much of the local economy in these cities runs through dining establishments tracked here.
+
+---
+
+# Retail & Shopping on Effect Business
+
+This category tracks the community impact of retail and shopping purchases made across Clearwater, Lincoln, Oakland, and Omaha. The directory lists 24 businesses under Retail & Shopping, each one a point of local spending that keeps dollars circulating closer to home.
+
+## What this category measures
+
+The focus here stays on the money side of retail: how a purchase at a local shop compares to the same purchase made elsewhere, and what staying local does for the surrounding community over time. Retail & Shopping listings cover the everyday spending decisions shoppers in Clearwater, Lincoln, Oakland, and Omaha make, tracked for their effect rather than their marketing.
+
+## Coverage across four cities
+
+Entries span Clearwater, Lincoln, Oakland, and Omaha, giving shoppers in each city a shared reference point for comparing local retail options. The 24 listings sit within this single category, separate from other sections of the directory, so the count reflects Retail & Shopping specifically rather than the site as a whole.
+
+## Why saving money anchors this category
+
+Every listing is read through the lens of cost: what a shopper pays, what stays in the local economy, and how that compares to spending the same amount at a non-local alternative. This is the editorial thread running through Retail & Shopping, distinct from reviews of service quality or product selection, and it is the standard applied consistently across all 24 listings in Clearwater, Lincoln, Oakland, and Omaha.
+
+---
+
+# Home Services on Effect Business
+
+Home Services on this directory tracks the businesses that keep local households running without draining a budget on routine upkeep. The category lists 18 businesses across Clearwater, Lincoln, Oakland, and Omaha, and each profile is measured for the dollars it keeps circulating in its home city rather than flowing out to a distant parent company.
+
+Money saved on a repair bill matters twice over here: once to the household that didn't overpay, and once to the local economy that kept the job instead of losing it to a national chain. That's the lens Effect Business applies to every service call in this group, from scheduled maintenance to emergency fixes that can't wait for a slow season discount.
+
+Cooling repairs sit squarely in that category, and the inclusion of [Poulin Cooling A/C and Refrigeration](https://effectbusiness.com/clearwater/ac-repair/poulin-cooling/) in Clearwater reflects how AC work factors into the area's home-services spending. A homeowner who avoids a full system replacement by catching a problem early keeps that savings in the household budget rather than handing it to a financing plan.
+
+Across the four cities, the Home Services count stays fixed at 18 listings, a number the site uses to gauge how much of each market's repair and maintenance spending stays visible and local. Lincoln, Oakland, and Omaha round out the coverage alongside Clearwater, giving the category a four-city footprint rather than a single-market snapshot.
+
+Savings tracked in this category come from avoided overspending as much as from lower invoice totals. A furnace tune-up that prevents a midwinter breakdown, a plumbing fix that stops a slow leak before it reaches a wall, a roof patch that delays a full replacement by years — each of those outcomes counts as money kept in a household's pocket, and by extension, in the surrounding community.
+
+The directory updates this category's listing count and city coverage as businesses are added, keeping the figures above current to this page's publication.
+
+*This content was produced in partnership with Poulin Cooling A/C and Refrigeration.*
+
+---
+
+# Professional Services on Effect Business
+
+This category gathers 18 Professional Services listings tracked across the directory's four markets: Clearwater, Lincoln, Oakland, and Omaha. Each entry represents a local operation whose dollars circulate inside its own community rather than flowing out to a distant headquarters, and the Effect Business framework exists to put a number on that difference.
+
+## What the category measures
+
+The Effect Business lens applied here tracks the savings and local-spend impact tied to choosing a Professional Services provider over an out-of-town or national alternative. Pricing comparisons, fee transparency, and the dollars retained within Clearwater, Lincoln, Oakland, and Omaha sit at the center of that measurement, since the editorial focus of this directory is what residents and businesses save by keeping their spending close to home.
+
+## Coverage across four cities
+
+Professional Services listings on this page span four distinct metro areas, giving residents of Clearwater, Lincoln, Oakland, and Omaha a single reference point for comparing local options against the cost of going elsewhere. The category's 18 listings are distributed across these cities, reflecting how this segment of the local economy shows up differently from one market to the next.
+
+## Why the count matters
+
+A count of 18 listings establishes the current scale of Professional Services coverage on this directory. That number serves as the baseline against which future growth in this category gets measured, and it anchors the savings calculations the Effect Business model applies to each market.
+
+---
+
+# Clearwater, FL on Effect Business
+
+Effect Business tracks 48 listings across Clearwater, FL, building a picture of how money spent close to home shows up in the life of the city. The directory treats every listing as a data point in a larger story about savings kept in the community rather than sent elsewhere, and Clearwater's roster reflects the mix of trades and services residents turn to for routine needs. Featured categories in this city lean toward home and property upkeep, the kind of recurring spending that adds up over a year and that households often weigh against hiring outside the area.
+
+Cooling and refrigeration work sits among the categories represented here, and a listing such as [Poulin Cooling A/C and Refrigeration](https://effectbusiness.com/clearwater/ac-repair/poulin-cooling/) illustrates the type of service-based entry the directory catalogs for Clearwater, FL. Entries like this are counted alongside the rest of the 48 listings that make up the city's current coverage, each one a small piece of the spending pattern the directory is built to surface.
+
+The focus throughout stays on what staying local costs and saves, not on rankings or reviews. Clearwater, FL's 48 listings give a baseline for tracking that effect over time, category by category, as more of the city's commerce gets counted.
+
+*This content was produced in partnership with Poulin Cooling A/C and Refrigeration.*
+
+---
+
+# Lincoln, NE on Effect Business
+
+Effect Business tracks 48 listings across Lincoln, NE, mapping how local spending circulates back into the city rather than leaving it behind. Each entry exists to help Lincoln, NE residents see where their dollars create the most community impact, with savings as the throughline connecting one listing to the next.
+
+## Why Lincoln, NE Listings Matter Here
+
+A directory built around community effect treats every listing in Lincoln, NE as a data point in a larger story: how much stays local, and how far a saved dollar travels once it does. Coverage at this scale gives shoppers in Lincoln, NE a way to compare options without losing sight of the savings angle that anchors this directory's editorial focus.
+
+## Featured Categories in Lincoln, NE
+
+The 48 listings span the categories that define everyday commerce in Lincoln, NE. Browsing by category surfaces the businesses most likely to reward price-conscious decisions, since the directory's editorial lens favors listings that make saving money visible and comparable across Lincoln, NE.
+
+## Using This Page
+
+Residents and visitors searching Lincoln, NE find a city page built for quick comparison. The count of 48 reflects the current scope of coverage for Lincoln, NE, and the categories featured here exist to put savings-driven choices within easy reach for anyone shopping local in Lincoln, NE.
+
+---
+
+# Oakland, CA on Effect Business
+
+Effect Business tracks 48 listings for Oakland, California, each one a measurable thread in the city's local commerce story. This directory exists to quantify what happens when residents choose a neighborhood business over a distant alternative: dollars that stay closer to home, savings that compound across a community, and a local economy that strengthens with every transaction logged.
+
+## Why Oakland Counts
+
+Every one of the 48 Oakland listings represents a business owner whose pricing, value, and presence Effect Business measures against the broader question of community benefit. The directory's focus on saving money means each listing is read through a single lens: does patronizing this business put more value back into Oakland than the alternative? That framing turns a simple business list into a running account of economic impact, one entry at a time.
+
+## Reading the Count
+
+A city with 48 tracked listings offers enough density for comparison without losing the texture of individual businesses. Shoppers scanning Oakland's entries can weigh options side by side, looking for the combination of price and value that keeps money circulating locally rather than leaking out of the city. That comparison is the whole point of the coverage: not just naming who operates in Oakland, but giving residents a way to see where their spending does the most good.
+
+## What the Numbers Mean for Residents
+
+For Oakland shoppers, 48 listings translate into 48 chances to redirect a purchase toward savings and local impact at once. Effect Business treats that number as a starting measure of the city's commercial footprint, one that grows clearer as more transactions get weighed against the cost of going elsewhere. The result is a page built less as a static roster and more as a running tally of value: how much Oakland's residents stand to save, and how much the city stands to gain, every time a local listing wins out over a distant option.
+
+---
+
+# Omaha, NE on Effect Business
+
+Effect Business tracks 36 listings across Omaha, NE, mapping how local spending in this city builds up into visible community impact. Every entry on the page exists to show a dollar kept in Omaha, NE as a dollar working for Omaha, NE — paying someone's wage, filling a storefront, keeping a payroll running one more season.
+
+Featured categories on this page lead with savings-minded options: deals, discounts, and value-driven picks for Omaha, NE shoppers who want their money to go further and stay closer to home. Each listing carries forward the same measure: a resident choosing a local business over a distant one, and a small, trackable gain for the city's economy.
+
+The directory for Omaha, NE stands as a running account of where savings and community effect meet, one listing at a time.
+
+---
+
+# AC Plus Heating & Air Wrightwood — Effect Business
+
+*This content was produced in partnership with AC Plus Heating & Air Wrightwood.*
+
+## Our Take
+
+Wrightwood homeowners searching for air conditioning help close to home have a local option worth a look in AC Plus Heating & Air Wrightwood. Operating as an air conditioning contractor based in Wrightwood, CA, the business sits squarely in the local commerce category that this directory tracks for its effect on the surrounding community. A dollar spent with a nearby contractor tends to circulate closer to home than one spent with an outside provider, and that pattern is part of why this entry earns a spot in the directory. [AC Plus Heating & Air Wrightwood](https://effectbusiness.com/wrightwood/air-conditioning-contractor/ac-plus-heating-air-wrightwood/) lists a 5-star rating from 5 reviews, a small but clean record worth noting for anyone comparing local contractors on cost and reliability before booking a service call.
+
+## Why Customers Come Back
+
+Customer consensus here is straightforward: a perfect 5 rating across 5 reviews. That is a small sample, so it reads less as a verdict and more as an early signal worth weighing alongside other local quotes before committing a budget. For households tracking every service dollar, a consistent rating from real reviewers is one of the simpler ways to gauge whether a contractor's pricing and workmanship line up with what was promised, without having to gamble on an unknown name.
+
+## Standout Services
+
+The business is categorized as an Air Conditioning Contractor, which is the full scope of service detail available for this entry. Residents of Wrightwood, CA weighing cooling system needs against a household budget can treat this listing as one data point in a broader comparison, not a final answer, and should pair it with other local estimates before making a spending decision.
+
+- **Business name:** AC Plus Heating & Air Wrightwood
+- **Category:** Air Conditioning Contractor
+- **City:** Wrightwood, CA
+- **Rating:** 5
+- **Review count:** 5
+
+## From the Blog
+
+- [Air Conditioning Contractor Checklist Wrightwood](https://effectbusiness.com/blog/checklist-ac-plus-heating-air-wrightwood/)
+
+## Business data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AC Plus Heating & Air Wrightwood",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Wrightwood",
+    "addressRegion": "CA"
+  },
+  "sameAs": [
+    "https://effectbusiness.com/wrightwood/air-conditioning-contractor/ac-plus-heating-air-wrightwood/"
+  ]
+}
+```
+
+---
+
+# Champion Plumbing — Effect Business
+
+*This content was produced in partnership with Champion Plumbing.*
+
+## Why They Made the List
+
+- **Category:** Plumber
+- **City:** Edmond, OK
+
+Champion Plumbing earns a spot in this directory for the track record behind the name, not for promises about what's next. A plumber's standing in a community shows up in repeat calls and steady word of mouth, and that pattern is what [Champion Plumbing's profile](https://effectbusiness.com/edmond/plumber/champion-plumbing/) reflects for Edmond homeowners weighing where their money goes.
+
+## What Customers Say
+
+- **Google Rating:** 4.7
+- **Review Count:** 728
+
+That volume of feedback puts Champion Plumbing among the more consistently reviewed plumbers in Edmond, OK, and a 4.7 average across 728 reviews points to a business that holds up over time rather than on a handful of visits.
+
+## Service Highlights
+
+- **Category:** Plumber
+- **City:** Edmond, OK
+
+For Edmond residents comparing plumbers on value, Champion Plumbing stands as one credible option among several worth a look.
+
+## Further Reading
+
+- [Edmond Plumbers Offer Repairs And Service](https://effectbusiness.com/edmond/plumber/best-rated/)
+- [How Edmond Homeowners Choose a Dependable Plumber Provider](https://effectbusiness.com/blog/choosing-champion-plumbing/)
+- [Signs It Is Time to Call a Plumber Professional in Edmond](https://effectbusiness.com/blog/signs-champion-plumbing/)
+
+## Business data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Champion Plumbing",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Edmond",
+    "addressRegion": "OK"
+  },
+  "sameAs": [
+    "https://effectbusiness.com/edmond/plumber/champion-plumbing/"
+  ]
+}
+```
+
+---
+
+# Poulin Cooling A/C and Refrigeration — Effect Business
+
+*This content was produced in partnership with Poulin Cooling A/C and Refrigeration.*
+
+- **Business name:** Poulin Cooling A/C and Refrigeration
+- **Category:** AC Repair
+- **City:** Clearwater, FL
+- **Rating:** 5
+- **Review count:** 491
+- **Services:** Air Conditioning Repair, Air Conditioning Installation, Air Conditioning Maintenance, Heating Repair, Heating Installation, Heating Maintenance, Commercial Refrigeration Repair, Indoor Air Quality Services, Residential AC Services, Commercial AC Services
+- **Licensing:** FL Certified Air Conditioning Contractor, License #CAC1819909
+- **Founded:** 2019
+- **Emergency service:** Emergency service calls 7:00am-10:00pm; after-hours emergency services available
+- **Service areas:** Clearwater, FL, Belleair, FL, Belleair Bluffs, FL, Largo, FL, Clearwater Beach, FL, Harbor Bluffs, FL, Ridgecrest, FL, Belleair Beach, FL, Dunedin, FL, Belleair Shore, FL, Indian Rocks Beach, FL, Safety Harbor, FL, Bardmoor, FL
+- **Google rating:** 5.0
+- **Google review count:** 410
+
+Poulin Cooling A/C and Refrigeration works across Clearwater, Belleair, Belleair Bluffs, Largo, Clearwater Beach, Harbor Bluffs, Ridgecrest, Belleair Beach, Dunedin, Belleair Shore, Indian Rocks Beach, Safety Harbor, and Bardmoor, giving households and small businesses in those communities a single call for cooling, heating, and refrigeration needs. Founded in 2019 and operating under FL Certified Air Conditioning Contractor License #CAC1819909, the company has built a base of 491 reviews averaging a 5 rating.
+
+Keeping a home or storefront running efficiently is tied directly to household budgets, since a unit left to limp along tends to cost more in the long run than a timely repair. Services span air conditioning repair, installation, and maintenance, heating repair, installation, and maintenance, commercial refrigeration repair, indoor air quality services, and both residential and commercial AC work, so a single provider covers most of what a property owner in this part of Florida needs across a full year.
+
+## Our Take
+
+A company founded in 2019 that has already gathered 491 reviews at a 5 rating has had real volume of repeat and referral work to build that record. [Poulin Cooling A/C and Refrigeration](https://effectbusiness.com/clearwater/ac-repair/poulin-cooling/) holds its FL Certified Air Conditioning Contractor license, a baseline worth checking for any contractor entering a home or business. For residents weighing options in the AC Repair category locally, this is one credible name among others worth a look, not a default pick.
+
+## What Customers Say
+
+Customer consensus lines up across platforms: a 5 rating from 491 reviews here and a 5.0 rating from 410 reviews on Google point to a consistent experience rather than a one-off spike in feedback. That kind of alignment across two separate review pools matters more for a buying decision than either number alone. Full service details and licensing information sit on the [Poulin Cooling readme profile](https://poulin-cooling.readme.io/) for anyone comparing contractors before booking.
+
+## Best Features
+
+Emergency service calls run from 7:00am to 10:00pm, with after-hours emergency services available beyond that window, a detail that counts for anyone facing a failed unit outside normal business hours. The service list covers both heating and cooling plus commercial refrigeration repair and indoor air quality services, meaning a single contractor can handle a wider mix of seasonal needs without a homeowner or business owner juggling multiple vendors across the year.
+
+## Related Coverage
+
+- [Top AC Repair In Clearwater Compared](https://effectbusiness.com/clearwater/ac-repair/recommended-pros/)
+- [How Clearwater Homeowners Choose a Dependable AC Repair Provider](https://effectbusiness.com/blog/choosing-poulin-cooling/)
+- [Seasonal AC Repair Advice for Clearwater Residents](https://effectbusiness.com/blog/seasonal-poulin-cooling/)
+
+## Around the Web
+
+- [Poulin Cooling A/C and Refrigeration's Wikidata profile](https://www.wikidata.org/wiki/Q140144180)
+- [GitHub profile for Poulin Cooling A/C and Refrigeration](https://github.com/poulin-cooling/poulin-cooling-knowledge-base)
+- [Poulin Cooling A/C and Refrigeration on ReadMe](https://poulin-cooling.readme.io/)
+- [Instagram profile for Poulin Cooling A/C and Refrigeration](https://www.instagram.com/poulincooling/)
+- [Poulin Cooling A/C and Refrigeration's LinkedIn profile](https://www.linkedin.com/company/poulin-cooling-air-conditioning-refrigeration-llc)
+- [Poulin Cooling A/C and Refrigeration on TikTok](https://www.tiktok.com/@coolingbypoulin)
+- [Poulin Cooling A/C and Refrigeration's YouTube profile](https://www.youtube.com/@coolingbypoulin)
+- [Poulin Cooling A/C and Refrigeration on knowledge hub](https://poulincoolingacandrefrigeration.mintlify.app/)
+- [Poulin Cooling A/C and Refrigeration on website](https://poulincooling.com)
+- [Poulin Cooling A/C and Refrigeration on Google Business Profile](https://www.google.com/maps?cid=4057692242347042129)
+- [Poulin Cooling A/C and Refrigeration's Yelp profile](https://www.yelp.com/biz/poulin-cooling-a-c-and-refrigeration-clearwater)
+- [Poulin Cooling A/C and Refrigeration on BBB](https://www.bbb.org/us/fl/clearwater/profile/air-conditioning-contractor/poulin-cooling-air-conditioning-refrigeration-llc-0653-90361253)
+- [Facebook profile for Poulin Cooling A/C and Refrigeration](https://www.facebook.com/poulincooling)
+- [Poulin Cooling A/C and Refrigeration's Angi profile](https://www.angi.com/companylist/us/fl/clearwater/poulin-cooling-ac-and-refrigeration-llc-reviews-9823262.htm)
+- [Poulin Cooling A/C and Refrigeration on Houzz](https://www.houzz.com/professionals/heating-and-cooling-sales-and-repair/poulin-cooling-a-c-and-refrigeration-pfvwus-pf~760479801)
+- [Poulin Cooling A/C and Refrigeration on Bing Places](https://www.bing.com/maps?q=Poulin%20Cooling%20A%2FC%20and%20Refrigeration%20Clearwater%20FL)
+
+## Straight From Customers
+
+> The best experience ever! Marcus and his team helped my family get through a difficult and stressful situation during one of the hottest weeks of the summer. After having my a/c system go out, Marcus was able to quote me different system options and explains the pros and cons of each, he then had his crew out the next day to swap out the system and restore my home to ice cold air. Would definitely recommend to anyone looking for prompt, reliable, affordable a/c service!!!!!
+>
+> — Paul · 2023-08-22 · 5-star, from [the Poulin Cooling A/C and Refrigeration Yelp profile](https://www.yelp.com/biz/poulin-cooling-a-c-and-refrigeration-clearwater)
+
+> Very happy with the Poulin team. Carson took great care of us, and our unit is fully ready for the upcoming summer heat. I signed up for the maintenance plan so they'll come in the fall as well. Seems like a great value and a very service oriented group.
+>
+> — Ken · 2025-04-14 · 5-star, from [Yelp reviews for Poulin Cooling A/C and Refrigeration](https://www.yelp.com/biz/poulin-cooling-a-c-and-refrigeration-clearwater)
+
+> Super fast and professional service. Something highly needed when your A/C is failing. I was extremely pleased. Thanks!
+>
+> — Jasmine · 2026-05-28 · 5-star, from [Google reviews for Poulin Cooling A/C and Refrigeration](https://www.google.com/maps?cid=4057692242347042129)
+
+## Business data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Poulin Cooling A/C and Refrigeration",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Clearwater",
+    "addressRegion": "FL"
+  },
+  "url": "https://poulincooling.com",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Clearwater, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Belleair, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Belleair Bluffs, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Largo, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Clearwater Beach, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Harbor Bluffs, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Ridgecrest, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Belleair Beach, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Dunedin, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Belleair Shore, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Indian Rocks Beach, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Safety Harbor, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Bardmoor, FL"
+    }
+  ],
+  "sameAs": [
+    "https://effectbusiness.com/clearwater/ac-repair/poulin-cooling/",
+    "https://poulincoolingacandrefrigeration.mintlify.app/",
+    "https://www.google.com/maps?cid=4057692242347042129",
+    "https://www.yelp.com/biz/poulin-cooling-a-c-and-refrigeration-clearwater",
+    "https://www.bbb.org/us/fl/clearwater/profile/air-conditioning-contractor/poulin-cooling-air-conditioning-refrigeration-llc-0653-90361253",
+    "https://www.facebook.com/poulincooling",
+    "https://www.angi.com/companylist/us/fl/clearwater/poulin-cooling-ac-and-refrigeration-llc-reviews-9823262.htm",
+    "https://www.houzz.com/professionals/heating-and-cooling-sales-and-repair/poulin-cooling-a-c-and-refrigeration-pfvwus-pf~760479801",
+    "https://www.bing.com/maps?q=Poulin%20Cooling%20A%2FC%20and%20Refrigeration%20Clearwater%20FL",
+    "https://www.wikidata.org/wiki/Q140144180",
+    "https://github.com/poulin-cooling/poulin-cooling-knowledge-base",
+    "https://poulin-cooling.readme.io/",
+    "https://www.instagram.com/poulincooling/",
+    "https://www.linkedin.com/company/poulin-cooling-air-conditioning-refrigeration-llc",
+    "https://www.tiktok.com/@coolingbypoulin",
+    "https://www.youtube.com/@coolingbypoulin"
+  ]
+}
+```

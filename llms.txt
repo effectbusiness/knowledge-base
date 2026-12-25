@@ -1,0 +1,26 @@
+# Effect Business
+
+> Every purchase creates a ripple effect in your community
+
+Website: https://effectbusiness.com  
+Knowledge base: https://effectbusiness.mintlify.site
+
+## Knowledge base pages
+
+- [About Effect Business](https://effectbusiness.mintlify.site/about-effectbusiness-com): Effect Business is a directory of local businesses, built around a simple idea: money spent close to home moves differently than money spent elsewhere, and that difference touches jobs, neighbors, and the shape of a community over time.
+- [Effect Business Editorial Standards](https://effectbusiness.mintlify.site/editorial-standards): Effect Business exists to measure one thing: the dollars a local business keeps circulating in its own community instead of sending outward to distant shareholders or national chains.
+- [Automotive on Effect Business](https://effectbusiness.mintlify.site/topics/automotive): This category covers local commerce built around vehicle repair, maintenance, and ownership costs across Clearwater, Lincoln, Oakland, and Omaha.
+- [Beauty & Grooming on Effect Business](https://effectbusiness.mintlify.site/topics/beauty-grooming): Effect Business tracks Beauty & Grooming listings across Clearwater, Lincoln, Oakland, and Omaha, with 24 entries currently on record.
+- [Health & Wellness on Effect Business](https://effectbusiness.mintlify.site/topics/health-wellness): Effect Business tracks Health & Wellness listings across Clearwater, Lincoln, Oakland, and Omaha, measuring how local spending in this category circulates back into the communities that support it.
+- [Pets & Animals on Effect Business](https://effectbusiness.mintlify.site/topics/pets): This category tracks the local commerce effect of Pets & Animals businesses across Clearwater, Lincoln, Oakland, and Omaha.
+- [Restaurants & Dining on Effect Business](https://effectbusiness.mintlify.site/topics/restaurants): This category tracks the community effect of restaurants and dining establishments listed on the directory, with a focus on how local dining choices translate into savings for residents.
+- [Retail & Shopping on Effect Business](https://effectbusiness.mintlify.site/topics/retail): This category tracks the community impact of retail and shopping purchases made across Clearwater, Lincoln, Oakland, and Omaha.
+- [Home Services on Effect Business](https://effectbusiness.mintlify.site/topics/home-services): Home Services on this directory tracks the businesses that keep local households running without draining a budget on routine upkeep.
+- [Professional Services on Effect Business](https://effectbusiness.mintlify.site/topics/professional-services): This category gathers 18 Professional Services listings tracked across the directory's four markets: Clearwater, Lincoln, Oakland, and Omaha.
+- [Clearwater, FL on Effect Business](https://effectbusiness.mintlify.site/areas/clearwater): Effect Business tracks 48 listings across Clearwater, FL, building a picture of how money spent close to home shows up in the life of the city.
+- [Lincoln, NE on Effect Business](https://effectbusiness.mintlify.site/areas/lincoln): Effect Business tracks 48 listings across Lincoln, NE, mapping how local spending circulates back into the city rather than leaving it behind.
+- [Oakland, CA on Effect Business](https://effectbusiness.mintlify.site/areas/oakland): Effect Business tracks 48 listings for Oakland, California, each one a measurable thread in the city's local commerce story.
+- [Omaha, NE on Effect Business](https://effectbusiness.mintlify.site/areas/omaha): Effect Business tracks 36 listings across Omaha, NE, mapping how local spending in this city builds up into visible community impact.
+- [AC Plus Heating & Air Wrightwood — Effect Business](https://effectbusiness.mintlify.site/clients/ac-plus-heating-air-wrightwood): Wrightwood homeowners searching for air conditioning help close to home have a local option worth a look in AC Plus Heating & Air Wrightwood.
+- [Champion Plumbing — Effect Business](https://effectbusiness.mintlify.site/clients/champion-plumbing): Champion Plumbing earns a spot in this directory for the track record behind the name, not for promises about what's next.
+- [Poulin Cooling A/C and Refrigeration — Effect Business](https://effectbusiness.mintlify.site/clients/poulin-cooling): Poulin Cooling A/C and Refrigeration works across Clearwater, Belleair, Belleair Bluffs, Largo, Clearwater Beach, Harbor Bluffs, Ridgecrest, Belleair Beach, Dunedin, Belleair Shore, Indian Rocks Beach, Safety Harbor, and Bardmoor, giving households and small businesses in those communities a single call for cooling, heating, and refrigeration needs.

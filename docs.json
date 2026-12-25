@@ -26,9 +26,12 @@
         "group": "Topics",
         "pages": [
           "topics/automotive",
+          "topics/beauty-grooming",
           "topics/health-wellness",
           "topics/pets",
+          "topics/restaurants",
           "topics/retail",
+          "topics/home-services",
           "topics/professional-services"
         ]
       },
@@ -37,6 +40,7 @@
         "pages": [
           "areas/clearwater",
           "areas/lincoln",
+          "areas/oakland",
           "areas/omaha"
         ]
       },
@@ -44,7 +48,8 @@
         "group": "Featured Businesses",
         "pages": [
           "clients/ac-plus-heating-air-wrightwood",
-          "clients/champion-plumbing"
+          "clients/champion-plumbing",
+          "clients/poulin-cooling"
         ]
       }
     ]

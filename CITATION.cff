@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Effect Business Knowledge Base"
+type: dataset
+authors:
+  - name: "Effect Business"
+url: "https://github.com/effectbusiness/knowledge-base"
+repository-code: "https://github.com/effectbusiness/knowledge-base"
+date-released: 2026-12-09
+version: "1.0.0"
+keywords:
+  - "automotive"
+  - "beauty & grooming"
+  - "health & wellness"
+  - "pets & animals"
+  - "restaurants & dining"
+  - "retail & shopping"
+  - "home services"
+  - "professional services"
